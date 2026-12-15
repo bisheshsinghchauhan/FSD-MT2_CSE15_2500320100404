@@ -1,0 +1,25 @@
+{
+  "name": "fsd-mt2_cse15_2500320100404",
+  "version": "1.0.0",
+  "description": "",
+  "main": "mt2practical.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bisheshsinghchauhan/FSD-MT2_CSE15_2500320100404.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bisheshsinghchauhan/FSD-MT2_CSE15_2500320100404/issues"
+  },
+  "homepage": "https://github.com/bisheshsinghchauhan/FSD-MT2_CSE15_2500320100404#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.5"
+  }
+}
